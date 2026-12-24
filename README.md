@@ -10,8 +10,23 @@
 <p align="center">
   <a href="https://github.com/hccccc01333/kpl-research/actions/workflows/ci.yml"><img src="https://github.com/hccccc01333/kpl-research/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.14-3572A5?logo=python&amp;logoColor=white" alt="Python 3.14"></a>
-  <a href="docs/licensing.md"><img src="https://img.shields.io/badge/License-Noncommercial-D93D43" alt="非商业使用许可"></a>
+  <a href="docs/licensing.md"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-D93D43" alt="License: PolyForm Noncommercial 1.0.0 (source-available, noncommercial)"></a>
   <a href="https://hccccc01333.github.io/KPLdata-site/"><img src="https://img.shields.io/badge/Website-Online-25865B" alt="在线静态网站"></a>
+</p>
+
+<p align="center">
+  <a href="https://kpldata-site.hccccc01333.workers.dev"><img src="https://img.shields.io/badge/Live%20Demo-Workers-25865B?logo=cloudflareworkers&amp;logoColor=white" alt="Live Demo: Cloudflare Workers 主入口"></a>
+  <a href="start.py"><img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Local-0078D6?logo=windows&amp;logoColor=white" alt="Platform: Windows，本地运行"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Stack-Requests%20%7C%20pandas%20%7C%20NumPy%20%7C%20scikit--learn-3776AB?logo=python&amp;logoColor=white" alt="Stack: Requests, pandas, NumPy, scikit-learn"></a>
+  <a href="kpl_insight/frontend/README.md"><img src="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JavaScript%20%7C%20Three.js-323330?logo=javascript&amp;logoColor=F7DF1E" alt="Web Stack: HTML, CSS, JavaScript, Three.js"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hccccc01333/kpl-research"><img src="https://img.shields.io/github/stars/hccccc01333/kpl-research?style=flat&amp;logo=github&amp;label=Stars" alt="GitHub Stars"></a>
+  <a href="https://github.com/hccccc01333/kpl-research/forks"><img src="https://img.shields.io/github/forks/hccccc01333/kpl-research?style=flat&amp;logo=github&amp;label=Forks" alt="GitHub Forks"></a>
+  <a href="https://github.com/hccccc01333/kpl-research/issues"><img src="https://img.shields.io/github/issues/hccccc01333/kpl-research?style=flat&amp;logo=github&amp;label=Issues" alt="Open Issues"></a>
+  <a href="https://github.com/hccccc01333/kpl-research/pulls"><img src="https://img.shields.io/github/issues-pr/hccccc01333/kpl-research?style=flat&amp;logo=github&amp;label=PRs" alt="Open Pull Requests"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-2ea44f?logo=github&amp;logoColor=white" alt="Contributions Welcome"></a>
 </p>
 
 <p align="center">
@@ -22,6 +37,8 @@
 </p>
 
 # KPL赛研 · KPL赛事数据分析与复盘平台
+
+> **TL;DR：** 一套可本地运行、可自行扩展的 KPL 赛事数据分析与复盘平台：查赛程、战队、选手与英雄表现，回看分钟级胜率变化，研究 BP 与系列赛；线上即可体验归档功能，实时采集与预测在本地运行。
 
 **KPL赛研是一套可在自己电脑上运行、可自行扩展的 KPL 赛事数据分析与复盘平台，源码公开，限非商业使用。** 从查询赛程、战队和选手表现，到查看比赛中的胜率变化、模拟系列赛结果，希望让比赛数据不只停留在赛后统计，而成为理解比赛的另一种方式。
 
@@ -75,11 +92,11 @@ KPL赛研围绕这些问题，将采集、整理、建模和展示连接起来�
 
 ## 值得关注的设计
 
-- **从一场比赛继续查下去。** 赛程、战队、选手、英雄与单局详情相互关联，汇总统计可以回到具体对局查看。
-- **不只看结果，也看过程。** 在有分钟快照的比赛中，把经济、资源和胜率放在同一条时间轴上，帮助找到值得回看录像的时段。
-- **用合适的参照理解表现。** 选手 × 英雄分析提供同位置、同英雄的分位数参照，减少只看总量、忽略位置职责的误读。
-- **把单局和系列赛分开研究。** 局内胜率、BO7 比分模拟、逐手 BP 回放和战队长期选禁风格，分别回答不同层次的问题。
-- **让分析有据可查。** 保留原始响应、数据覆盖说明与结构化报告，区分比赛事实、模型估算和仍需验证的判断。
+- **🧭 从一场比赛继续查下去。** 赛程、战队、选手、英雄与单局详情相互关联，汇总统计可以回到具体对局查看。
+- **🎞️ 不只看结果，也看过程。** 在有分钟快照的比赛中，把经济、资源和胜率放在同一条时间轴上，帮助找到值得回看录像的时段。
+- **📊 用合适的参照理解表现。** 选手 × 英雄分析提供同位置、同英雄的分位数参照，减少只看总量、忽略位置职责的误读。
+- **🎲 把单局和系列赛分开研究。** 局内胜率、BO7 比分模拟、逐手 BP 回放和战队长期选禁风格，分别回答不同层次的问题。
+- **🧾 让分析有据可查。** 保留原始响应、数据覆盖说明与结构化报告，区分比赛事实、模型估算和仍需验证的判断。
 
 这些设计共同构成项目的特点：不仅提供一个预测数字，也把数字背后的比赛、数据和方法连接起来。
 
@@ -819,13 +836,26 @@ AI 辅助完成的代码与其他贡献一样，需要经过核对和审阅。�
 
 后续重点是补充真实过程样本、改进时间外评估与翻盘局分析、完善历史数据质量，并持续改善查询和复盘体验。
 
+## Star History
+
+<a href="https://star-history.com/#hccccc01333/kpl-research&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=hccccc01333/kpl-research&type=Date&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=hccccc01333/kpl-research&type=Date">
+    <img src="https://api.star-history.com/svg?repos=hccccc01333/kpl-research&type=Date" alt="Star History Chart for hccccc01333/kpl-research" width="100%">
+  </picture>
+</a>
+
 ## 反馈与参与
 
 欢迎使用已有网站，也欢迎提出具体问题、参与修正数据与改进代码。
 
 反馈时附上赛事或比赛标识、页面位置、数据范围和复现步骤。例如“某场 G2 的胜方与官方大场比分对不上”，会比“数据好像不对”更容易定位。
 
-[提交 Issue](https://github.com/hccccc01333/kpl-research/issues) · [贡献指南](CONTRIBUTING.md) · [给项目一颗 Star](https://github.com/hccccc01333/kpl-research)。
+- **提交 Issue：** 功能建议、数据修正、界面问题和文档疑问都欢迎通过 [Issues](https://github.com/hccccc01333/kpl-research/issues) 提出；反馈前可以先搜索是否已有同类讨论。
+- **提交 PR：** Pull Request（PR）同样欢迎，分析、采集、前端、文档与测试的改进都可以参与。请先阅读[贡献指南](CONTRIBUTING.md)，较大改动建议先开 Issue 对齐范围；一个 PR 聚焦一个问题，并写清改动目的、数据范围与验证步骤。
+- **许可边界：** 本项目源码公开、非商业使用，采用 PolyForm Noncommercial 1.0.0，不属于 OSI 开源软件；商业用途需另行取得授权。提交新增贡献表示有权按该许可提供该贡献，第三方代码与赛事素材仍遵循各自许可。详见[许可说明](docs/licensing.md)。
+- **点亮 Star：** 如果项目对你的复盘或开发有帮助，欢迎[给项目一颗 Star](https://github.com/hccccc01333/kpl-research)，也欢迎把在线体验分享给同样关注 KPL 的朋友。
 
 ## 许可与声明
 
